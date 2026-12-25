@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b16">
+<meta name="description" content="Un message de paix, d'amour et de joie pour Noël 2026, de la part de Ruben KEREKOU.">
+<title>Joyeux Noël à tous — Ruben KEREKOU</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap');
+:root{--green:#071b16;--green2:#123b2b;--gold:#efd18b;--cream:#fff8e9;--red:#a72b36}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--green);color:var(--cream);font-family:Poppins,Arial,sans-serif;overflow-x:hidden}
+button{font:inherit}
+nav{position:fixed;z-index:50;top:0;left:0;width:100%;padding:13px 5%;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#061610eF;backdrop-filter:blur(14px);border-bottom:1px solid #efd18b44}
+.logo{font:600 16px Cinzel,serif;letter-spacing:2px;color:var(--gold);white-space:nowrap}
+.navlinks{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+.navlinks button{border:1px solid transparent;background:transparent;color:#fff;padding:9px 11px;font-size:10px;letter-spacing:1px;cursor:pointer;border-radius:3px}
+.navlinks button.active,.navlinks button:hover{border-color:var(--gold);color:var(--gold)}
+.page{display:none;min-height:100vh;animation:fade .55s ease}
+.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.hero{min-height:100vh;padding:130px 20px 65px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 38%,#24573c 0%,#0c2b1e 48%,#04120d 100%);position:relative;overflow:hidden}
+.eyebrow,.kicker{font-size:10px;letter-spacing:5px;color:var(--gold)}
+.tree{font-size:clamp(90px,17vw,150px);margin:18px 0;filter:drop-shadow(0 0 22px #eacb77aa);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(2deg)}}
+.hero h1{font:700 clamp(38px,9vw,88px)/1.2 Cinzel,serif;color:var(--gold);text-shadow:0 0 30px #eacb7755}
+.hero h1 span{display:block;font:italic 500 clamp(29px,7vw,65px) Playfair Display,serif;color:#fff}
+.rule{width:85px;height:1px;background:var(--gold);margin:24px auto}
+.lead{max-width:650px;color:#e1e8df;line-height:2;font-size:14px;margin:0 auto 27px}
+.btn{display:inline-block;border:1px solid var(--gold);border-radius:3px;padding:13px 22px;background:linear-gradient(110deg,#b88942,#f6e4ae,#bd914c);color:#142117;font-weight:600;font-size:11px;letter-spacing:1px;cursor:pointer;text-decoration:none;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #e9c87944}
+.content{min-height:100vh;padding:125px 7% 75px;text-align:center;background:radial-gradient(circle at top,#17452f,#071a12 68%)}
+h2{font:600 clamp(27px,5vw,43px) Cinzel,serif;color:var(--gold);margin:15px 0 22px}
+.wish{max-width:790px;margin:30px auto;padding:35px 25px;border:1px solid #e9c87977;background:#ffffff09;box-shadow:0 15px 45px #0003}
+.wish p{font:500 clamp(18px,3vw,24px)/1.9 "Playfair Display",serif}
+.wish strong{color:var(--gold)}
+.gifts{max-width:850px;margin:35px auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:17px}
+.gift{padding:27px 14px;border:1px solid #ffffff30;background:#ffffff09;border-radius:10px;cursor:pointer;transition:.3s}
+.gift:hover{transform:translateY(-7px);border-color:var(--gold)}
+.gift .icon{font-size:48px}.gift h3{font:600 20px "Playfair Display",serif;color:var(--gold);margin:10px 0}.gift p{font-size:11px;color:#d5ddd5}
+#giftMessage{max-width:600px;min-height:58px;margin:20px auto;color:var(--gold);font:20px/1.7 "Playfair Display",serif}
+.magic{position:relative;min-height:100vh;overflow:hidden;padding:125px 5% 75px;text-align:center;background:radial-gradient(ellipse at 50% 75%,#214c42 0%,transparent 48%),linear-gradient(#02091a,#142544 58%,#0a251d)}
+.magic:before{content:"";position:absolute;bottom:-55px;left:-8%;width:116%;height:170px;background:#061b13;border-radius:50% 50% 0 0}
+.magicInner{position:relative;z-index:2}
+.moon{position:absolute;right:12%;top:110px;width:75px;height:75px;border-radius:50%;background:#fff0bd;box-shadow:0 0 25px #fff0bd,0 0 85px #fff0bd66}
+.magicTitle{font:700 clamp(31px,7vw,65px) Cinzel,serif;color:var(--gold);text-shadow:0 0 25px #f3d58b88;margin:15px 0}
+.stars{position:absolute;inset:0;pointer-events:none}
+.star{position:absolute;color:#fff;animation:twinkle 1.8s infinite alternate}
+@keyframes twinkle{to{opacity:.25;transform:scale(.65)}}
+.scenes{max-width:1100px;margin:35px auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.scene{min-height:430px;padding:28px 18px;border:1px solid #efd18b99;border-radius:17px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 15px 45px #0006}
+.nativity{background:radial-gradient(circle at 50% 35%,#e8bc6c99,transparent 48%),linear-gradient(155deg,#49321e,#17100b)}
+.santa{background:radial-gradient(circle at 50% 25%,#d13b4b88,transparent 50%),linear-gradient(155deg,#183a5b,#09172b)}
+.scene h3{font:600 19px Cinzel,serif;color:#ffe2a1;margin-bottom:18px}
+.art{font-size:clamp(34px,6vw,61px);line-height:1.55;filter:drop-shadow(0 0 10px #fff5)}
+.sceneCaption{font:italic 22px "Playfair Display",serif;color:var(--gold);margin:12px 0}
+.scene p{max-width:370px;font-size:12px;line-height:1.9;color:#fff3df}
+.magicMessage{max-width:720px;margin:30px auto;padding:30px 22px;background:#ffffff0d;border:1px solid #efd18b88;backdrop-filter:blur(8px);font:clamp(17px,3vw,23px)/1.9 "Playfair Display",serif}
+.magicMessage strong{color:var(--gold)}
+.lights{margin:20px;color:var(--gold);letter-spacing:9px;font-size:22px;text-shadow:0 0 15px gold}
+.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px auto}
+.time{min-width:75px;padding:14px 9px;border:1px solid #e9c87977;background:#ffffff0b}
+.time span{display:block;font:28px Cinzel,serif;color:var(--gold)}.time small{font-size:9px;letter-spacing:1px}
+.share{padding:65px 15px;text-align:center;background:#081d15;border-top:1px solid #e9c87933}
+footer{padding:27px 12px;text-align:center;background:#04130e;border-top:1px solid #e9c87955;color:var(--gold);font:18px "Playfair Display",serif}
+footer strong{display:block;font:600 21px Cinzel,serif;margin:8px 0}
+footer small{display:block;color:#c8c7b6;font:10px Poppins,sans-serif;letter-spacing:2px;margin-top:8px}
+.snow{position:fixed;top:-20px;z-index:100;pointer-events:none;color:white;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) translateX(35px);opacity:.1}}
+@media(max-width:650px){nav{flex-direction:column;padding:10px 3%;gap:7px}.logo{font-size:13px}.navlinks{justify-content:center}.navlinks button{padding:8px 7px;font-size:9px}.hero{padding-top:145px}.content,.magic{padding-top:145px}.scenes{grid-template-columns:1fr}.scene{min-height:365px}.moon{top:145px;width:53px;height:53px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">✦ NOËL ROYAL</div>
+  <div class="navlinks" aria-label="Navigation principale">
+    <button class="active" data-page="home" onclick="showPage('home',this)">ACCUEIL</button>
+    <button data-page="wishes" onclick="showPage('wishes',this)">MES VŒUX</button>
+    <button data-page="magic" onclick="showPage('magic',this)">SCÈNES DE NOËL</button>
+  </div>
+</nav>
+
+<main>
+  <section id="home" class="page active">
+    <header class="hero">
+      <div class="eyebrow">✦ ÉDITION SPÉCIALE · 2026 ✦</div>
+      <div class="tree" aria-hidden="true">🎄</div>
+      <h1>JOYEUX <span>NOËL À TOUS</span></h1>
+      <div class="rule"></div>
+      <p class="lead">Que la magie de Noël illumine vos maisons, que la paix remplisse vos cœurs et que le bonheur accompagne chacun de vos pas.</p>
+      <button class="btn" onclick="showPage('wishes')">DÉCOUVRIR MES VŒUX ✦</button>
+    </header>
+  </section>
+
+  <section id="wishes" class="page">
+    <div class="content">
+      <div class="eyebrow">✦ UN MESSAGE POUR TOUS ✦</div>
+      <h2>La magie du partage</h2>
+      <div class="rule"></div>
+      <div class="wish">
+        <p>À ma famille, à mes amis, à mes proches et à toutes les personnes qui rendent ce monde meilleur…<br><br>
+        Que Noël vous apporte la <strong>paix</strong>, que l'amour habite vos cœurs, que la santé accompagne vos familles et que l'espoir illumine votre avenir.<br><br>
+        Que vos rêves trouvent leur chemin et que vos sourires ne disparaissent jamais.<br><br>
+        <strong>Je vous souhaite un merveilleux Noël ! ❤️</strong></p>
+      </div>
+      <h2>Ouvrez un cadeau 🎁</h2>
+      <p class="lead">Choisissez une surprise pour découvrir votre petit message.</p>
+      <div class="gifts">
+        <button class="gift" onclick="openGift(0)"><div class="icon">🕊️</div><h3>La paix</h3><p>Un souhait de sérénité</p></button>
+        <button class="gift" onclick="openGift(1)"><div class="icon">❤️</div><h3>L'amour</h3><p>Un souhait de tendresse</p></button>
+        <button class="gift" onclick="openGift(2)"><div class="icon">✨</div><h3>L'espoir</h3><p>Un souhait pour demain</p></button>
+      </div>
+      <div id="giftMessage" aria-live="polite"></div>
+      <button class="btn" onclick="showPage('magic')">VOIR LES DEUX SCÈNES DE NOËL ✨</button>
+    </div>
+  </section>
+
+  <section id="magic" class="page">
+    <div class="magic">
+      <div class="stars" id="stars"></div>
+      <div class="moon" aria-hidden="true"></div>
+      <div class="magicInner">
+        <div class="eyebrow">✦ DEUX SCÈNES, UNE FÊTE ✦</div>
+        <h2 class="magicTitle">LA MAGIE DE NOËL</h2>
+        <div class="lights">✧ ✦ ✧ ✦ ✧</div>
+        <div class="scenes">
+          <article class="scene nativity">
+            <h3>✦ LA NAISSANCE DE JÉSUS ✦</h3>
+            <div class="art">⭐</div>
+            <div class="art">👼</div>
+            <div class="art">🐑　🐄　🫏</div>
+            <div class="art">👨🏻　👩🏻</div>
+            <div class="art">👶🏻</div>
+            <div class="sceneCaption">Jésus est né !</div>
+            <p>À Bethléem, Marie et Joseph accueillent l'enfant Jésus dans une humble étable. Une étoile brille dans la nuit pour annoncer cette naissance.</p>
+          </article>
+          <article class="scene santa">
+            <h3>✦ LE PÈRE NOËL ET LES ENFANTS ✦</h3>
+            <div class="art">🌙　⭐　❄️</div>
+            <div class="art">🎅🏻</div>
+            <div class="art">🧒🏻　👧🏽　🧒🏾</div>
+            <div class="art">🎁　🎁　🎁</div>
+            <div class="art">🎄　✨</div>
+            <div class="sceneCaption">La joie de donner !</div>
+            <p>Le Père Noël distribue des cadeaux aux enfants réunis autour du sapin. Une fête remplie de sourires, de partage et de surprises.</p>
+          </article>
+        </div>
+        <div class="magicMessage">Que cette fête nous rappelle l'importance de la <strong>paix, de la générosité et de l'amour</strong>. Que chaque famille connaisse la joie et l'espérance.<br><br><strong>Merveilleux Noël à tous ! ❤️</strong></div>
+        <button class="btn" onclick="celebrate()">🎉 CÉLÉBRER NOËL</button>
+        <p id="celebration" aria-live="polite" style="margin-top:20px;color:#f2d18b"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="share">
+  <div class="eyebrow">✦ LE PROCHAIN RENDEZ-VOUS ✦</div>
+  <h2>Prochain Noël</h2>
+  <p class="lead">En attendant une nouvelle saison de magie…</p>
+  <div class="countdown">
+    <div class="time"><span id="days">0</span><small>JOURS</small></div>
+    <div class="time"><span id="hours">0</span><small>HEURES</small></div>
+    <div class="time"><span id="minutes">0</span><small>MINUTES</small></div>
+    <div class="time"><span id="seconds">0</span><small>SECONDES</small></div>
+  </div>
+  <button class="btn" onclick="shareWhatsApp()">PARTAGER SUR WHATSAPP</button>
+</section>
+
+<footer>
+  🎄 JOYEUX NOËL DE LA PART DE
+  <strong>RUBEN KEREKOU</strong>
+  <small>NOËL 2026 · PAIX · AMOUR · BONHEUR</small>
+  <small>✦ UN MESSAGE DU CŒUR POUR TOUS ✦</small>
+</footer>
+
+<script>
+function showPage(id,button){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const page=document.getElementById(id);
+  if(page) page.classList.add('active');
+  document.querySelectorAll('.navlinks button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+const giftMessages=[
+  "🕊️ Que la paix et la sérénité habitent votre maison. Joyeux Noël !",
+  "❤️ Que l'amour, la joie et les belles rencontres accompagnent votre vie.",
+  "✨ Que vos espoirs deviennent de beaux projets et que votre avenir soit lumineux."
+];
+function openGift(i){document.getElementById('giftMessage').textContent=giftMessages[i];}
+function updateCountdown(){
+  const target=new Date('December 25, 2027 00:00:00').getTime();
+  const diff=Math.max(0,target-Date.now());
+  document.getElementById('days').textContent=Math.floor(diff/86400000);
+  document.getElementById('hours').textContent=Math.floor(diff%86400000/3600000);
+  document.getElementById('minutes').textContent=Math.floor(diff%3600000/60000);
+  document.getElementById('seconds').textContent=Math.floor(diff%60000/1000);
+}
+updateCountdown();setInterval(updateCountdown,1000);
+function makeSnow(){
+  const el=document.createElement('span');el.className='snow';el.textContent='❄';
+  el.style.left=Math.random()*100+'vw';el.style.fontSize=(10+Math.random()*15)+'px';
+  el.style.opacity=.4+Math.random()*.6;el.style.animationDuration=(5+Math.random()*7)+'s';
+  document.body.appendChild(el);setTimeout(()=>el.remove(),12000);
+}
+setInterval(makeSnow,350);
+const stars=document.getElementById('stars');
+for(let i=0;i<65;i++){
+  const s=document.createElement('span');s.className='star';s.textContent='✦';
+  s.style.left=Math.random()*100+'%';s.style.top=Math.random()*95+'%';
+  s.style.fontSize=(5+Math.random()*10)+'px';s.style.animationDelay=Math.random()*3+'s';stars.appendChild(s);
+}
+function celebrate(){
+  document.getElementById('celebration').textContent='🎉 JOYEUX NOËL À TOUS ! ❤️🎄✨';
+  for(let i=0;i<35;i++){
+    const e=document.createElement('span');e.className='snow';
+    e.textContent=['✨','🎊','❄','⭐','🎁'][Math.floor(Math.random()*5)];
+    e.style.left=Math.random()*100+'vw';e.style.animationDuration=(3+Math.random()*4)+'s';
+    document.body.appendChild(e);setTimeout(()=>e.remove(),8000);
+  }
+}
+function shareWhatsApp(){
+  const text='🎄✨ JOYEUX NOËL DE LA PART DE RUBEN KEREKOU ! ❤️\n\nQue la paix, l’amour, la santé et le bonheur remplissent vos vies et vos familles.\n\nPassez un merveilleux Noël ! 🎁';
+  window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank');
+}
+</script>
+</body>
+</html>
